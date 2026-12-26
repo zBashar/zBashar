@@ -12,5 +12,5 @@
   <a href="https://bashar.business"><img src="assets/b-site.png" alt="bashar.business" height="48"></a>
   <a href="https://astonishing-rugelach-2c60c1.netlify.app/"><img src="assets/b-kash.png" alt="Kashkool" height="48"></a>
   <a href="https://x.com/Bashar_HQ"><img src="assets/b-x.png" alt="X: @Bashar_HQ" height="48"></a>
+  <a href="https://github.com/sponsors/zBashar"><img src="assets/b-give.png" alt="Donate" height="48"></a>
 </p>
-<!-- Donate button (assets/b-give.png) goes here once GitHub Sponsors is open -->
