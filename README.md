@@ -2,7 +2,7 @@
 
 <img src="assets/work.png" alt="What I work with. Design: brand identity, UX/UI, motion graphics, creative direction. Build: Rust, C++, Windows apps, web, Arabic and English." width="100%">
 
-<a href="https://github.com/zBashar/Snipt"><img src="assets/snipt.png" alt="Snipt: screenshots and screen video for Windows" width="49%"></a>&nbsp;<a href="https://github.com/zBashar/Typt"><img src="assets/typt.png" alt="Typt: a launcher for Windows" width="49%"></a>
+<a href="https://github.com/zBashar/Snipt"><img src="assets/snipt.png" alt="Snipt: screenshots and screen video for Windows, written in Rust" width="49%"></a>&nbsp;<a href="https://github.com/zBashar/Typt"><img src="assets/typt.png" alt="Typt: a launcher for Windows" width="49%"></a>
 
 <a href="https://github.com/zBashar/Kept"><img src="assets/kept.png" alt="Kept: a file explorer for Windows, written in Rust" width="49%"></a>&nbsp;<a href="https://github.com/zBashar/Dockt"><img src="assets/dockt.png" alt="Dockt: a taskbar, Start menu and Alt+Tab for Windows, written in Rust" width="49%"></a>
 
